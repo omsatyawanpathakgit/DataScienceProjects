@@ -80,7 +80,6 @@ if uploaded_file is not None:
     st.image(
         image,
         caption="Image selected for classification",
-        use_container_width=True
     )
 
     # Classification button
