@@ -4,6 +4,7 @@ import numpy as np
 import cv2
 import joblib
 from PIL import Image
+from pathlib import Path
 
 # Page configuration
 st.set_page_config(
@@ -25,7 +26,8 @@ st.divider()
 # Load the trained model
 @st.cache_resource
 def load_model():
-    return joblib.load("Fire_Detection_Model.pkl")
+    model_path = Path(__file__).resolve().parent / "Fire_Detection_Model.pkl"
+    return joblib.load(model_path)
 
 model = load_model()
 

@@ -62,3 +62,20 @@ Build an image classification model that accurately identifies whether a given i
 - PIL (Pillow)
 - NumPy, Matplotlib
 - KaggleHub
+
+## Streamlit Cloud Deployment
+
+The app directory includes a `requirements.txt` with the runtime dependencies:
+
+```bash
+streamlit
+tensorflow==2.16.1
+numpy==1.26.4
+opencv-python-headless
+joblib
+Pillow
+```
+
+Use `streamlit_code.py` as the main file in Streamlit Cloud and keep
+`Fire_Detection_Model.pkl` in the same directory. The app resolves the model
+by its file location rather than the process working directory.
