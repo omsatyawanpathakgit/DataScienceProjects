@@ -23,6 +23,10 @@ st.write(
 
 st.divider()
 
+st.write("Visit my profile website[Visit my profile](https://ospprofilewebsite.vercel.app/) to view my projects.")
+
+st.divider()
+
 # Load the trained model
 @st.cache_resource
 def load_model():
