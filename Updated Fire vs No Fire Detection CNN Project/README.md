@@ -65,15 +65,16 @@ Build an image classification model that accurately identifies whether a given i
 
 ## Streamlit Cloud Deployment
 
-The app directory includes a `requirements.txt` with the runtime dependencies:
+Both the repository root and the app directory include a `requirements.txt`
+with the runtime dependencies:
 
 ```bash
-streamlit
+streamlit==1.39.0
 tensorflow==2.16.1
 numpy==1.26.4
-opencv-python-headless
-joblib
-Pillow
+opencv-python-headless==4.10.0.84
+joblib==1.4.2
+Pillow==10.4.0
 ```
 
 Use `streamlit_code.py` as the main file in Streamlit Cloud and keep
