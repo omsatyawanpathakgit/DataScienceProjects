@@ -18,6 +18,11 @@ st.write(
     "using a Convolutional Neural Network (CNN)."
 )
 st.divider()
+st.write(
+    "Visit [my profile website](https://ospprofilewebsite.vercel.app/) "
+    "to view my projects."
+)
+st.divider()
 
 
 @st.cache_resource

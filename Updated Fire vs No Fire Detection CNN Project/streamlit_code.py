@@ -23,7 +23,10 @@ st.write(
 
 st.divider()
 
-st.write("Visit my profile website[Visit my profile](https://ospprofilewebsite.vercel.app/) to view my projects.")
+st.write(
+    "Visit [my profile website](https://ospprofilewebsite.vercel.app/) "
+    "to view my projects."
+)
 
 st.divider()
 
